@@ -10,8 +10,44 @@
 }
 
 .contact-description {
+  color: var(--text-secondary);
   font-size: 1rem;
   max-width: 600px;
   margin: 0 auto;
   line-height: 1.6;
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 3rem;
+    flex-wrap: wrap;
+}
+
+.contact-link {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1rem 1.5rem;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--card-radius);
+    color: var(--text-primary);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.contact-link:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent-primary);
+    box-shadow: var(--purple-glow);
+    background: var(--accent-muted);
+}
+
+.contact-link svg {
+  width: 24px;
+  height: 24px;
+  color: var(--accent-highlight);
+  flex-shrink: 0;
 }

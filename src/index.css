@@ -1,17 +1,45 @@
+:root {
+    /* Background colors */
+    --bg-primary: #0B0B10;
+    --bg-secondary: #14141D;
+    --bg-card: rgba(255, 255, 255, 0.03);
+
+    /* Accent colors */
+    --accent-primary: #A855F7;
+    --accent-highlight: #C084FC;
+    --accent-muted: rgba(168, 85, 247, 0.12);
+
+    /* Text colors */
+    --text-primary: #F4F4F5;
+    --text-secondary: #92929F;
+
+    /* Borders and effects */
+    --border-color: rgba(192, 132, 252, 0.18);
+    --purple-glow: 0 0 15px rgba(168, 85, 247, 0.2);
+
+    /* Shared styling */
+    --card-radius: 12px;
+    --transition: 0.3s ease;
+}
+
 * {
   box-sizing: border-box;
   font-family: "Space Grotesk", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 html,
 body {
   margin: 0;
   padding: 0;
-  width: 100%;
 }
+
 
 body {
   min-width: 320px;
-  background-color: rgb(10, 19, 75);
-  color: white;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
 }

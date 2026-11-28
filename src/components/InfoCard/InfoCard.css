@@ -1,64 +1,81 @@
-.info-card-container {
-  display: flex;
-  flex-direction: row;
-  border: 2px solid red;
-}
 
 .info-card-container {
   display: flex;
   align-items: center;
   gap: 1rem;
   padding: 1.25rem;
-  border: 1px solid #333;
-  border-radius: 12px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--card-radius);
 
-  /* Transparent glass look */
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid rgba(0, 255, 255, 0.2);
-  border-radius: 12px;
-
-  /* Smooth hover animation */
-  transition:
-    border-color 0.3s ease,
-    background 0.3s ease,
-    transform 0.3s ease,
-    box-shadow 0.3s ease;
+  transition: var(--transition);
 }
 
 .info-card-container:hover {
-  background: rgba(0, 255, 255, 0.05);
-  border-color: rgba(0, 255, 255, 0.7);
-  /* border-color: #a855f7; */
-  box-shadow: 0 0 15px rgba(0, 255, 255, 0.12);
-  transform: translateY(-3px);
+  transform: translateY(-4px);
+  border-color: var(--accent-primary);
+  box-shadow: var(--purple-glow);
+  background: var(--accent-muted);
 }
 
 .card-icon {
   flex-shrink: 0;
-  width: clamp(40px, 4vw, 56px);
-  aspect-ratio: 1 / 1;
+  width: 48px;
+  height: 48px;
 
   display: flex;
   align-items: center;
   justify-content: center;
 
-  color: #00ffff;
-  /* color: #a855f7; */
-  background: rgba(0, 255, 255, 0.08);
-  border: 1px solid rgba(0, 255, 255, 0.2);
+  color: var(--accent-highlight);
+  background: var(--accent-muted);
   border-radius: 10px;
 }
 
 .card-info h3 {
   margin: 0;
   font-size: 0.85rem;
-  font-weight: 400;
-  color: #9ca3af;
+  font-weight: 500;
+  color: var(--text-secondary);
 }
 
 .card-info p {
   margin: 0.35rem 0 0;
   font-size: 1rem;
-  color: #f3f4f6;
-  overflow-wrap: anywhere;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+@media (max-width: 768px) {
+  .about-section {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .about-left,
+  .about-right {
+    width: 100%;
+  }
+
+  .about-left {
+    height: auto;
+  }
+
+  .about-right {
+    height: auto;
+  }
+
+  .profile-pic {
+    width: min(80%, 320px);
+    height: 400px;
+  }
+
+  .right-content-container {
+    height: auto;
+    padding: 0;
+  }
+
+  .info-fields {
+    grid-template-columns: 1fr;
+  }
 }

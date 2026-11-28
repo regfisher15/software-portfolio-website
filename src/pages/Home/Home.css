@@ -2,73 +2,194 @@
 
 .home-section {
     /* background-color: red; */
-    width: 100vw;
-    height: 100vh;
+    width: 100%;
+    min-height: 100vh;
     display: flex;
+    align-items: center;
+    padding: 4rem 5vw;
+    position: relative;
+    overflow: hidden;
+}
+
+.home-section::before {
+    content: "";
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    top: 0;
+    right: 0;
+
+    background: radial-gradient(
+        circle,
+        rgba(168, 85, 247, 0.35) 0%,
+        rgba(168, 85, 247, 0.12) 40%,
+        transparent 70%
+    );
+
+    filter: blur(30px);
+    pointer-events: none;
+    z-index: 0;
 }
 
 .home-left {
-    /* background-color: purple; */
     width: 50%;
-    padding-left: 5vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+    z-index: 1;
 }
 
-.home-left h1 {
-    font-size: clamp(2rem, 6vw, 10rem);
-    font-family: "Space Grotesk", sans-serif;
+.home-name {
+    display: flex;
+    flex-direction: column;
+    font-size: clamp(3.5rem, 6vw, 6.5rem);
+    font-weight: 700;
+    line-height: 0.95;
+    letter-spacing: -3px;
+    margin: 0;
 }
 
-.home-left h2 {
-    font-size: clamp(1rem, 3vw, 5rem);
+.home-name::after {
+    content: "";
+    width: 180px;
+    height: 4px;
+    background: var(--accent-primary);
+    border-radius: 4px;
+    margin-top: 1.25rem;
+    box-shadow: var(--purple-glow);
 }
 
-.home-left p {
-    font-size: clamp(0.5rem, 1.5vw, 2.5rem);
+.name-first {
+    color: var(--text-primary);
+}
+
+.name-last {
+    /* color: var(--accent-highlight); */
+    background: linear-gradient(
+        90deg,
+        var(--accent-primary),
+        var(--accent-highlight),
+        var(--accent-primary)
+    );
+
+    background-size: 200% auto;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    animation: nameShimmer 5s ease-in-out infinite;
+}
+
+.home-role {
+    font-size: clamp(1.25rem, 2vw, 2rem);
+    font-weight: 500;
+    color: var(--accent-highlight);
+    margin: 0;
+}
+
+.home-description {
+    max-width: 550px;
+    font-size: clamp(1rem, 1.2vw, 1.15rem);
+    line-height: 1.8;
+    color: var(--text-secondary);
+    margin: 0.5rem 0 0;
 }
 
 .home-right {
-    /* background-color: blue; */
     width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.home-right img {
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+    object-fit: contain;
+
+    /* animation: float 4s ease-in-out infinite; */
 }
 
 .social-media-row {
     display: flex;
-    flex-direction: row;
-    justify-content: flex-start;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1.5rem;
 }
 
-.social-media-links {
-    /* background-color: red; */
+/* .social-media-links {
     width: clamp(40px, 4vw, 70px);
     aspect-ratio: 1 / 1;
     display: flex;
     align-items: center;
     justify-content: center;
     margin-right: 10%;
-    border: 3px solid black;
-    border-radius: 10px;
-    box-sizing: border-box;
-    transition: transform 0.2s ease;
+    border: 1px solid rgba(192, 132, 252, 0.25);
+    border-radius: 12px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+} */
+
+.social-media-links {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+
+    transition: var(--transition);
 }
 
 .social-media-links:hover {
-    transform: scale(1.2);
+    transform: translateY(-4px);
+    border-color: #A855F7;
 }
 
-.social-media-links img {
-    width: 60%;
-    height: 60%;
-    transition: transform 0.2s ease;
+.social-media-links svg {
+  font-size: 1.4rem;
+  color: var(--text-primary);
+  transition: var(--transition);
+}
+
+.social-media-links:hover svg {
+  color: var(--accent-highlight);
 }
 
 @media (max-width: 768px) {
     .home-section {
         flex-direction: column;
-        height: auto;
+        justify-content: center;
+        gap: 3rem;
+        padding: 5rem 7vw;
     }
 
     .home-left,
     .home-right {
         width: 100%;
     }
+
+    .home-right img {
+        max-width: 400px;
+    }
 }
+
+@keyframes nameShimmer {
+  0% {
+    background-position: 100% center;
+  }
+
+  50% {
+    background-position: 0% center;
+  }
+
+  100% {
+    background-position: 100% center;
+  }
+}
+
+
