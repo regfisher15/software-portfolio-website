@@ -1,9 +1,7 @@
 import './Home.css';
 import {
-    FaTiktok,
     FaGithub,
-    FaLinkedin,
-    FaInstagram
+    FaLinkedin
 } from "react-icons/fa";
 
 const Home = () => {
@@ -21,38 +19,22 @@ const Home = () => {
                     <div className="social-media-row">
                         <a
                             className="social-media-links"
-                            href="https://www.tiktok.com/"
+                            href="https://github.com/regfisher15"
                             target="_blank"
                             rel="noreferrer"
-                        >
-                            <FaTiktok />
-                        </a>
-
-                        <a
-                            className="social-media-links"
-                            href="https://github.com/"
-                            target="_blank"
-                            rel="noreferrer"
+                            aria-label="GitHub"
                         >
                             <FaGithub />
                         </a>
 
                         <a
                             className="social-media-links"
-                            href="https://www.linkedin.com/"
+                            href="https://www.linkedin.com/in/reggie-fisher-jr-410520256"
                             target="_blank"
                             rel="noreferrer"
+                            aria-label="LinkedIn"
                         >
                             <FaLinkedin />
-                        </a>
-
-                        <a
-                            className="social-media-links"
-                            href="https://www.instagram.com/"
-                            target="_blank"
-                            rel="noreferrer"
-                        >
-                            <FaInstagram />
                         </a>
                     </div>
                 </div>

@@ -28,7 +28,7 @@ const Skills = () => {
                         <SkillIcon icon="devicon-angular-plain" name="Angular" />
                         <SkillIcon icon="devicon-fastapi-plain" name="FastAPI" />
                         <SkillIcon icon="devicon-django-plain" name="Django" />
-                        <SkillIcon icon="devicon-threejs-original" name="Three.js" />
+                        <SkillIcon icon="devicon-sqlalchemy-plain" name="SQLAlchemy" />
                         <SkillIcon icon="devicon-matplotlib-plain" name="Matplotlib" />
                     </div>
                 </div>

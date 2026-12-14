@@ -1,5 +1,5 @@
 import "./Contact.css";
-import { Mail, Phone } from "lucide-react";
+import { Mail } from "lucide-react";
 import { FaLinkedin } from "react-icons/fa";
 // import { SiGithub, SiLinkedinIn } from "react-icons/si";
 
@@ -16,11 +16,6 @@ const Contact = () => {
                 <a href="mailto:regfisher15@gmail.com" className="contact-link">
                     <Mail />
                     <span>regfisher15@gmail.com</span>
-                </a>
-
-                <a href="tel:+13345310263" className="contact-link">
-                    <Phone />
-                    <span>(334) 531-0263</span>
                 </a>
 
                 <a

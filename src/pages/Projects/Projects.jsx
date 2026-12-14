@@ -1,10 +1,10 @@
 import "./Projects.css";
 import ProjectCard from "../../components/ProjectCard/ProjectCard";
-import OwlImage from "../../assets/owl.jpg";
 import SpotifyImage from "../../assets/spotify3.png";
 import TVImage from "../../assets/tv-tracker4.png";
 import WebglImage from "../../assets/webgl5.png";
 import SnakeImage from "../../assets/snake-game.png";
+import Tornado from "../../assets/tornado.png";
 
 const Projects = () => {
     return (
@@ -12,13 +12,13 @@ const Projects = () => {
             <h1 className="projects-title">Projects</h1>
 
             <div className="projects-grid">
-                <ProjectCard
-                    image={SnakeImage}
-                    title="Snake Game"
-                    description="A classic Snake game built with Python and Tkinter, featuring keyboard controls, dynamic scoring, randomly generated food, and collision detection. The project demonstrates object-oriented programming and GUI development in Python."
-                    technologies={["Python", "Tkinter"]}
-                    github="https://github.com/regfisher15/Snake-Game"
-                    liveDemo="https://vimeo.com/1250739180?fl=tl&fe=ec"
+                <ProjectCard 
+                    image={Tornado}
+                    title="Tornado Tracker"
+                    description="A full-stack web app for tracking tornadoes in real time and exploring their history. It maps live weather alerts across the US alongside an interactive dashboard of 75 years of tornado data."
+                    technologies={["Python", "JavaScript", "HTML", "CSS", "SQLAlchemy"]}
+                    github="https://github.com/regfisher15/tornado-tracker"
+                    liveDemo="https://tornado-tracker-production.up.railway.app/"
                 />
                 <ProjectCard
                     image={SpotifyImage}
@@ -40,10 +40,18 @@ const Projects = () => {
                     image={WebglImage}
                     title="WebGL 3D Projects"
                     description="Developed seven WebGL-based applications demonstrating 2D and 3D graphics rendering, object transformations, and interactive visual elements. This project explores the fundamentals of browser-based computer graphics."
-                    technologies={["HTML", "Javascript", "WebGL"]}
+                    technologies={["HTML", "JavaScript", "WebGL"]}
                     github="https://github.com/regfisher15/Computer-Graphics"
-                    liveDemo="https://example.com"
+                    liveDemo="https://regfisher15.github.io/Computer-Graphics/"
                 />
+                {/* <ProjectCard
+                    image={SnakeImage}
+                    title="Snake Game"
+                    description="A classic Snake game built with Python and Tkinter, featuring keyboard controls, dynamic scoring, randomly generated food, and collision detection. The project demonstrates object-oriented programming and GUI development in Python."
+                    technologies={["Python", "Tkinter"]}
+                    github="https://github.com/regfisher15/Snake-Game"
+                    liveDemo="https://vimeo.com/1250739180?fl=tl&fe=ec"
+                /> */}
             </div>
         </section>
     );
